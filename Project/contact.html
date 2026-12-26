@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Kontak Kami - Personal Website</title>
+</head>
+<body>
+
+    <header>
+        <h1>Hubungi Kami</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Formulir Kontak</h2>
+            <p>Silakan isi formulir di bawah ini untuk mengirimkan pesan kepada kami.</p>
+
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Informasi Pribadi</legend>
+                    
+                    <label for="nama">Nama Lengkap:</label><br>
+                    <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required>
+                    <br><br>
+
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="email" placeholder="contoh@mail.com" required>
+                    <br><br>
+
+                    <label>Jenis Kelamin:</label><br>
+                    <input type="radio" id="pria" name="gender" value="pria">
+                    <label for="pria">Laki-laki</label>
+                    <input type="radio" id="wanita" name="gender" value="wanita">
+                    <label for="wanita">Perempuan</label>
+                    <br><br>
+
+                    <label for="pesan">Pesan:</label><br>
+                    <textarea id="pesan" name="pesan" rows="5" cols="30" placeholder="Tuliskan pesan Anda di sini..."></textarea>
+                    <br><br>
+
+                    <button type="submit">Kirim Pesan</button>
+                    <button type="reset">Reset Form</button>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <hr>
+        <p>Lokasi: Indonesia | Media Sosial: @username</p>
+    </footer>
+
+</body>
+</html>

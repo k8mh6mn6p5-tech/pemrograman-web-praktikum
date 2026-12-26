@@ -1,0 +1,56 @@
+{
+  "mahasiswa": {
+    "nama": "Yonan",
+    "nim": "L200240265",
+    "semester": 4,
+    "tahun_akademik": "2023/2024"
+  },
+  "daftar_mata_kuliah": [
+    {
+      "kode_mk": "INF101",
+      "nama_matkul": "Pemrograman Web",
+      "sks": 3,
+      "hari": "Senin",
+      "jam": "08:00 - 10:30",
+      "ruang": "Lab Komputer 2",
+      "dosen_pengampu": [
+        "Yogiek Indra Kurniawan, S.T., M.T.",
+        "Azizah Fatmawati, S.T., M.Cs."
+      ],
+      "status_wajib": true,
+      "progres_kehadiran": 90.5,
+      "materi_bab": [
+        "Konsep Dasar Web & HTML5",
+        "Styling dengan CSS3",
+        "Client-side Scripting (JavaScript)",
+        "Server-side Programming (PHP)",
+        "Database Integration (MySQL)",
+        "JSON & XML Data Interchange"
+      ],
+      "keterangan": null
+    },
+    {
+      "kode_mk": "INF102",
+      "nama_matkul": "Sistem Operasi",
+      "sks": 2,
+      "hari": "Rabu",
+      "jam": "13:00 - 14:40",
+      "ruang": "Ruang Aula 1",
+      "dosen_pengampu": [
+        "Heru Setya Nugraha, S.T., M.Kom."
+      ],
+      "status_wajib": true,
+      "progres_kehadiran": 100.0,
+      "materi_bab": [
+        "Struktur Sistem Komputer",
+        "Manajemen Proses",
+        "Penjadwalan CPU",
+        "Deadlock",
+        "Manajemen Memori"
+      ],
+      "keterangan": "Ujian Tengah Semester diadakan secara offline"
+    }
+  ],
+  "total_sks_diambil": 5,
+  "is_krs_disetujui": true
+}

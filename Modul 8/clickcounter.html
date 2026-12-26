@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <title>Professional Click Counter</title>
+    
+</head>
+<body>
+
+    <div class="card">
+        <p>Total Klik</p>
+        <h1 id="counter">0</h1>
+        <br>
+        <div class="btn-group">
+            <button id="increment-btn">Tambah +</button>
+        </div>
+    </div>
+
+    <script>        
+        const counterDisplay = document.getElementById('counter');
+        const incrementBtn = document.getElementById('increment-btn');
+
+        let count = 0;
+
+        const updateUI = () => {
+            counterDisplay.textContent = count;
+            
+        };
+
+        incrementBtn.addEventListener('click', () => {
+            count++;
+            updateUI();
+        });
+
+    </script>
+</body>
+</html>

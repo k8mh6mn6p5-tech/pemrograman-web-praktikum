@@ -1,0 +1,30 @@
+{
+  "judul_halaman": "Data Mahasiswa Eksternal",
+  "jumlah_data": 2,
+  "status_aktif": true,
+  "data_kosong": null,
+  "mahasiswa": [
+    {
+      "id": 101,
+      "nama": "Budi Santoso",
+      "ipk": 3.75,
+      "is_graduate": false,
+      "kontak": {
+        "email": "budi@informatika.com",
+        "no_hp": "08123456789"
+      },
+      "hobi": ["Coding", "Gaming", "Reading"]
+    },
+    {
+      "id": 102,
+      "nama": "Siti Aminah",
+      "ipk": 3.90,
+      "is_graduate": true,
+      "kontak": {
+        "email": "siti@informatika.com",
+        "no_hp": null
+      },
+      "hobi": ["Design", "Swimming"]
+    }
+  ]
+}

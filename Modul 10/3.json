@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "nama": "Budi Santoso",
+    "email": "budi@informatika.com",
+    "kota": "Surakarta",
+    "matakuliah": ["Web Programming", "Basis Data"]
+  },
+  {
+    "id": 2,
+    "nama": "Siti Aminah",
+    "email": "siti@informatika.com",
+    "kota": "Yogyakarta",
+    "matakuliah": ["Struktur Data", "Algoritma"]
+  }
+]

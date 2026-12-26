@@ -1,0 +1,15 @@
+body {
+    background: blue;
+} 
+
+table {
+    background: grey;
+    border-style: dashed; /* Ini style border dari Percobaan 1 */
+    border-width: 4px;    /* Ketebalan garis agar terlihat jelas */
+    border-color: white;  /* Warna putih agar kontras dengan background */
+    padding: 15px;        /* Tambahan ruang di dalam garis biar rapi (opsional) */
+} 
+
+.td {
+    font-weight: bold;
+}

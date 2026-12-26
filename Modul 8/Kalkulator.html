@@ -1,0 +1,41 @@
+<html>
+<head>
+    <title>Kalkulator</title>
+    <script language='javascript'>
+        function tambah() {
+            nilaia = document.myform.a.value;
+            nilaib = document.myform.b.value;
+            hasil_tambah = parseInt(nilaia) + parseInt(nilaib);
+            document.myform.hasil.value = hasil_tambah;
+        }
+        function kurang() {
+            nilaia = document.myform.a.value;
+            nilaib = document.myform.b.value;
+            document.myform.hasil.value = nilaia - nilaib;
+        }
+        function kali() {
+            nilaia = document.myform.a.value;
+            nilaib = document.myform.b.value;
+            document.myform.hasil.value = nilaia * nilaib;
+        }
+        function bagi() {
+            nilaia = document.myform.a.value;
+            nilaib = document.myform.b.value;
+            document.myform.hasil.value = nilaia / nilaib;
+        }
+    </script>
+</head>
+<body>
+    <form name='myform'>
+        <h3>Kalkulator Sederhana</h3>
+        Nilai A = <input type='text' name='a' size='5'><br>
+        Nilai B = <input type='text' name='b' size='5'><br><br>
+        <input type="button" value="+" onclick="tambah()">
+        <input type="button" value="-" onclick="kurang()">
+        <input type="button" value="x" onclick="kali()">
+        <input type="button" value="/" onclick="bagi()">
+        <br><br>
+        <b>Hasil = </b><input type='text' name='hasil' size='5'>
+    </form>
+</body>
+</html>

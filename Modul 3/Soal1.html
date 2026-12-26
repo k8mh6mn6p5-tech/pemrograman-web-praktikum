@@ -1,0 +1,33 @@
+<html>
+<head>
+    <title>Program Penjumlahan</title>
+</head>
+<body>
+    <h3>Program Penjumlahan</h3>
+    <form method='POST' action='tambah.php'>
+        <p>Nilai A adalah <input type='text' name='nilaiA' value='10' size='5'></p>
+        <p>Nilai B adalah <input type='text' name='nilaiB' value='20' size='5'></p>
+        <p><input type='submit' name='submit' value='Jumlahkan'></p>
+    </form>
+
+    <?php
+    // Mematikan laporan notice agar tampilan bersih [cite: 31-35]
+    error_reporting(E_ALL ^ E_NOTICE);
+
+    // Mengambil nilai dari input form [cite: 36-44, 77-81]
+    $nilaiA = $_POST['nilaiA'];
+    $nilaiB = $_POST['nilaiB'];
+    $submit = $_POST['submit'];
+
+    // Logika jika tombol 'Jumlahkan' ditekan [cite: 45, 82]
+    if ($submit) {
+        $hasil = $nilaiA + $nilaiB; // Proses penjumlahan
+
+        echo "Nilai A adalah $nilaiA </br>";
+        echo "Nilai B adalah $nilaiB </br>";
+        echo "Jadi Nilai A ditambah Nilai B adalah $hasil."; [cite: 205-207]
+    }
+    ?>
+    <br><br>Done [cite: 208]
+</body>
+</html>

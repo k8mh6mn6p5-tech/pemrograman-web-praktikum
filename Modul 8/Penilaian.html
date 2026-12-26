@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Aplikasi Pengambil Keputusan Nilai</title>
+    <style>
+        body { font-family: sans-serif; margin: 20px; line-height: 1.6; }
+        .wadah { max-width: 400px; border: 1px solid #ccc; padding: 20px; border-radius: 10px; }
+        input { width: 100%; padding: 8px; margin: 10px 0; }
+        button { background-color: #28a745; color: white; padding: 10px; border: none; width: 100%; cursor: pointer; }
+        button:hover { background-color: #218838; }
+        #hasil { margin-top: 20px; font-weight: bold; font-size: 1.2em; text-align: center; }
+    </style>
+</head>
+<body>
+
+<div class="wadah">
+    <h3>Input Nilai Mahasiswa</h3>
+    <label>Masukkan Nilai (0-100):</label>
+    <input type="number" id="inputNilai" placeholder="Contoh: 85">
+    <button onclick="hitungNilai()">Cek Indeks</button>
+
+    <div id="hasil"></div>
+</div>
+
+<script type="text/javascript">
+    function hitungNilai() {
+        // Mengambil nilai dari input
+        var nilai = document.getElementById("inputNilai").value;
+        var teksHasil = document.getElementById("hasil");
+        var indeks = "";
+
+        // Logika Pengambil Keputusan sesuai ketentuan Modul 8 [cite: 201-206]
+        if (nilai >= 0 && nilai <= 20) {
+            indeks = "E";
+        } else if (nilai >= 21 && nilai <= 40) {
+            indeks = "D";
+        } else if (nilai >= 41 && nilai <= 60) {
+            indeks = "C";
+        } else if (nilai >= 61 && nilai <= 80) {
+            indeks = "B";
+        } else if (nilai >= 81 && nilai <= 100) {
+            indeks = "A";
+        } else {
+            indeks = "Nilai Tidak Valid! (Harus 0-100)";
+        }
+
+        // Menampilkan hasil ke browser
+        if (nilai >= 0 && nilai <= 100) {
+            teksHasil.innerHTML = "Indeks Nilai Anda: " + indeks;
+            teksHasil.style.color = "blue";
+        } else {
+            teksHasil.innerHTML = indeks;
+            teksHasil.style.color = "red";
+        }
+    }
+</script>
+
+</body>
+</html>

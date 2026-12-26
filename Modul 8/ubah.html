@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <title>Ganti Warna dengan Tombol</title>
+</head>
+<body>
+
+    <h1 id="judul">Klik Tombol di Bawah!</h1>
+    
+    <button onclick="ubahWarnaManual()">Ganti Warna Teks</button>
+
+    <script>
+        const elemenTeks = document.getElementById('judul');
+        
+        const koleksiWarna = [
+            '#e74c3c', // Merah
+            '#2ecc71', // Hijau
+            '#3498db', // Biru
+            '#f1c40f', // Kuning
+            '#9b59b6', // Ungu
+            '#e67e22'  // Oranye
+        ];
+        
+        let indexWarna = 0;
+
+        function ubahWarnaManual() {
+            elemenTeks.style.color = koleksiWarna[indexWarna];
+            
+            indexWarna = (indexWarna + 1) % koleksiWarna.length;
+        }
+    </script>
+
+</body>
+</html>

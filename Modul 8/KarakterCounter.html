@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Penghitung Karakter - Profesional</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; padding: 20px; background-color: #f4f4f9; }
+        textarea { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; resize: vertical; min-height: 150px; }
+        .status { margin-top: 10px; font-size: 1.1em; font-weight: bold; }
+        #angkaCounter { color: #ff0000; font-size: 1.5em; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h3>Karakter Counter</h3>
+    <p>Ketikkan sesuatu di bawah ini untuk menghitung jumlah karakter:</p>
+    
+    <form name="formHitung">
+        <textarea name="areaTeks" id="areaTeks" oninput="updateCounter()" placeholder="Tuliskan di sini..."></textarea>
+        
+        <div class="status">
+            Jumlah Karakter: <span id="angkaCounter">0</span>
+        </div>
+    </form>
+</div>
+
+<script type="text/javascript">
+    function updateCounter() {
+        var teks = document.getElementById("areaTeks").value;
+        var displayAngka = document.getElementById("angkaCounter");
+        
+        var jumlahKarakter = teks.length; 
+        
+        displayAngka.innerHTML = jumlahKarakter;
+    }
+</script>
+
+</body>
+</html>
